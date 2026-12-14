@@ -1,5 +1,7 @@
 # MTC Value Checker
 
+[![tests](https://github.com/manuarhosen/mtc-value-checker/actions/workflows/tests.yml/badge.svg)](https://github.com/manuarhosen/mtc-value-checker/actions/workflows/tests.yml) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 A small Python tool that checks **Mill Test Certificate (MTC)** values - chemistry and mechanical results - against the **limits of your specification**, and flags every value that is out of range or missing.
 
 ![Sample report](screenshot.png)
