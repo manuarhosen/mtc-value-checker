@@ -1,0 +1,12 @@
+property,min,max,unit,note
+C,,0.030,%,Example values for a 316L-type stainless steel - demonstration only; use the limits of your own product standard / specification
+Mn,,2.00,%,
+P,,0.045,%,
+S,,0.030,%,
+Si,,1.00,%,
+Cr,16.00,18.00,%,
+Ni,10.00,14.00,%,
+Mo,2.00,3.00,%,
+YS_MPa,170,,MPa,
+UTS_MPa,485,,MPa,
+EL_pct,35,,%,
