@@ -1,0 +1,14 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest
+      - run: pytest -v
+      - name: Sample report (exit 1 = FAIL values found, as expected)
+        run: python mtc_check.py sample_certificate.csv sample_limits.csv --html report.html || test $? -eq 1
