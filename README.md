@@ -36,3 +36,6 @@ Run the tests with `python test_mtc_check.py` (or `python -m pytest`). No packag
 
 ---
 Made by **Manuar Hosen Khan** - QA/QC & QHSE Documentation · [manuarhosen.com](https://manuarhosen.com) · [LinkedIn](https://www.linkedin.com/in/manuarhosen) · MIT licence
+
+### Validation rules
+The supplied demonstration profile requires C, Mn, P, S, Si, Cr, Ni, Mo, YS_MPa, UTS_MPa and EL_pct. Adapt CHEMISTRY and MECHANICAL together with approved limits and units before using another specification. The program does no unit conversion or grade identification. Verify the correct bounds and units independently. Invalid or absent readings require review. Missing heat IDs, invalid limits and malformed files stop the run. Exit codes are 0 for all PASS, 1 for FAIL or CHECK and 2 for input errors. On errors disregard any previously generated report. Results are screening aids only.
