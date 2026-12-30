@@ -8,8 +8,8 @@ A small Python tool that checks **Mill Test Certificate (MTC)** values - chemist
 
 ## How it works
 
-1. Put the certificate values in a CSV - one row per heat, one column per property (`C, Mn, P, S, Si, Cr, Ni, Mo, YS_MPa, UTS_MPa, EL_pct` ... any names you like).
-2. Put your limits in a second CSV: `property, min, max` (leave min or max empty when there is none).
+1. Put the certificate values in a CSV - one row per heat. The first column is `heat`, then these 11 columns, with exactly these names: `C, Mn, P, S, Si, Cr, Ni, Mo, YS_MPa, UTS_MPa, EL_pct`. You can add more columns, for example `N`.
+2. Put your limits in a second CSV: `property, min, max`. All 11 properties need a limit. Leave min or max empty when there is only one, but not both.
 3. Run:
 
 ```bash
